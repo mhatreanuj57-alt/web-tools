@@ -23,3 +23,9 @@ Expect `q=C%2B%2B+basics`. Literal plus signs become percent escapes while the s
 Try `new URL("https://example.org/?p=2#intro").hash`.
 
 Expect `#intro`. The query stays in the search property and does not appear in this result.
+
+## Compare normalized origins
+
+Try `new URL("https://EXAMPLE.org:443/a").origin`.
+
+Expect `https://example.org`. The default HTTPS port disappears from the serialized origin.
