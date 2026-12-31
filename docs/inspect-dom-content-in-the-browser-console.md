@@ -11,3 +11,9 @@ Review each match. An intentionally empty decorative alt attribute is present an
 Run `Array.from(document.querySelectorAll("h1,h2,h3,h4,h5,h6"), h => h.tagName)`.
 
 Look for jumps such as H2 to H4 and inspect whether a parent heading is missing.
+
+## Spot duplicate IDs
+
+Run `const ids = Array.from(document.querySelectorAll("[id]"), e => e.id)` then `[...new Set(ids.filter((id,i) => ids.indexOf(id) !== i))]`.
+
+An empty array means no repeated IDs in the queried document. Shadow roots require separate checks.
