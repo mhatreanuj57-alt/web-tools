@@ -17,3 +17,9 @@ Expect both values in insertion order. Calling get alone returns only css.
 Try `new URLSearchParams({q: "C++ basics"}).toString()`.
 
 Expect `q=C%2B%2B+basics`. Literal plus signs become percent escapes while the space becomes a plus.
+
+## Read an anchor independently
+
+Try `new URL("https://example.org/?p=2#intro").hash`.
+
+Expect `#intro`. The query stays in the search property and does not appear in this result.
