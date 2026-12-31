@@ -23,3 +23,9 @@ An empty array means no repeated IDs in the queried document. Shadow roots requi
 Run `document.documentElement.lang`.
 
 An empty string indicates no language value on the root element. Compare any returned tag with the primary page language.
+
+## Measure horizontal overflow
+
+Run `document.documentElement.scrollWidth - document.documentElement.clientWidth` before and after narrowing the window.
+
+A positive difference measures extra horizontal pixels. Inspect fixed-width children before hiding overflow.
