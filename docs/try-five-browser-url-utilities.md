@@ -11,3 +11,9 @@ Expect `/docs/img/icon.svg`. A trailing slash makes start a directory for path r
 Try `new URLSearchParams("tag=css&tag=js").getAll("tag")`.
 
 Expect both values in insertion order. Calling get alone returns only css.
+
+## Encode a literal plus sign
+
+Try `new URLSearchParams({q: "C++ basics"}).toString()`.
+
+Expect `q=C%2B%2B+basics`. Literal plus signs become percent escapes while the space becomes a plus.
