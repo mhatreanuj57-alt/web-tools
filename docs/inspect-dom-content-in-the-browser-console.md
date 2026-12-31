@@ -17,3 +17,9 @@ Look for jumps such as H2 to H4 and inspect whether a parent heading is missing.
 Run `const ids = Array.from(document.querySelectorAll("[id]"), e => e.id)` then `[...new Set(ids.filter((id,i) => ids.indexOf(id) !== i))]`.
 
 An empty array means no repeated IDs in the queried document. Shadow roots require separate checks.
+
+## Read the declared language
+
+Run `document.documentElement.lang`.
+
+An empty string indicates no language value on the root element. Compare any returned tag with the primary page language.
